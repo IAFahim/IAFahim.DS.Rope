@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/IAFahim.DS.Rope.Bench/IAFahim.DS.Rope.Bench.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.DS.Rope/IAFahim.DS.Rope.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IAFahim.DS.Rope.Tests/IAFahim.DS.Rope.Tests.csproj" />
+  </Folder>
+</Solution>
